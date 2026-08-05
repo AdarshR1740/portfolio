@@ -130,13 +130,21 @@ section{margin-top:clamp(1rem,3vw,2rem)}
 .cases{padding-bottom:clamp(2.5rem,6vw,4rem);margin-top:1.75rem;display:grid;gap:1.25rem}
 .case{
   background:var(--raised);border-radius:var(--r-card);
-  box-shadow:var(--shadow-sm);padding:1.9rem 1.75rem;
+  box-shadow:var(--shadow-sm);padding:2.1rem 2rem;
+  display:grid;grid-template-columns:minmax(190px,270px) 1fr;
+  column-gap:clamp(2rem,5vw,4rem);row-gap:1rem;align-items:start;
+}
+.case-head{position:sticky;top:5.5rem}
+.case-body{min-width:0}
+@media(max-width:760px){
+  .case{grid-template-columns:1fr;row-gap:1.1rem}
+  .case-head{position:static}
 }
 .case-meta{font-size:.75rem;font-weight:700;color:var(--green-ink);margin:0;
   background:var(--wash);display:inline-block;padding:.35rem .75rem;border-radius:var(--r-pill)}
-.case h3{font-size:clamp(1.2rem,2.2vw,1.5rem);margin:.85rem 0 0;max-width:28ch;letter-spacing:-.02em}
-.context{margin:.85rem 0 0;color:var(--muted);max-width:60ch}
-.case ul{list-style:none;margin:1.15rem 0 0;padding:0;max-width:62ch}
+.case h3{font-size:clamp(1.2rem,2.2vw,1.5rem);margin:.85rem 0 0;letter-spacing:-.02em}
+.context{margin:.85rem 0 0;color:var(--muted)}
+.case ul{list-style:none;margin:0;padding:0}
 .case li{position:relative;padding-left:1.55rem;margin-bottom:.7rem}
 .case li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--green)}
 .case li.win::before{background:var(--ink)}
@@ -292,9 +300,12 @@ through the blog. Nobody could say which articles brought them in.</p>
 
       <div class="cases">
         <article class="case">
+          <div class="case-head">
           <p class="case-meta">SEO, AEO &amp; topical authority</p>
           <h3>The blog that produced 60% of meetings</h3>
-          <ul>
+          </div>
+          <div class="case-body">
+            <ul>
             <li>Designed 70 topic clusters, each with a pillar page,
 supporting articles and internal links between them. Every article was
 mapped to a search intent: informational, comparison, or
@@ -311,6 +322,7 @@ formatting. These earned 50+ snippet placements</li>
           </ul>
           <a class="out" href="https://www.startus-insights.com/innovators-guide/digital-transformation-framework/">Cornerstone piece &#8599;</a>
           <a class="out" href="https://www.startus-insights.com/authors/adarsh-r/">Published archive &#8599;</a>
+          </div>
         </article>
       </div>
     </div>
@@ -327,9 +339,12 @@ formatting. These earned 50+ snippet placements</li>
 
       <div class="cases">
         <article class="case">
+          <div class="case-head">
           <p class="case-meta">Gated assets &middot; Newsletter &middot; Conversion</p>
           <h3>Turning readers into meetings</h3>
-          <ul>
+          </div>
+          <div class="case-body">
+            <ul>
             <li>Positioned reports, matrices and whitepapers as gated
 assets inside the content funnel, so each research piece had a defined
 job in lead capture</li>
@@ -345,6 +360,7 @@ approval structure</li>
           </ul>
           <a class="out" href="https://www.glacis.com/reports/ai-for-lean-procurement-teams">AI for Lean Procurement Teams &#8599;</a>
           <a class="out" href="https://www.glacis.com/reports/ai-for-po-exception-management">AI for PO Exception Management &#8599;</a>
+          </div>
         </article>
       </div>
     </div>
@@ -361,9 +377,12 @@ approval structure</li>
 
       <div class="cases">
         <article class="case">
+          <div class="case-head">
           <p class="case-meta">Executive ghostwriting &amp; thought leadership</p>
           <h3>Writing in someone else's voice</h3>
-          <ul>
+          </div>
+          <div class="case-body">
+            <ul>
             <li>Ghostwrote ten LinkedIn posts for the Glacis founder, aimed at VP and Director-level supply chain and procurement buyers</li>
             <li>Wrote his gated reports under his byline, which meant holding the same voice across long-form and social</li>
             <li>For a retail-tech founder, wrote LinkedIn posts positioning digital receipts as a retail media channel</li>
@@ -374,6 +393,7 @@ starting from what the audience already believes</li>
             <li class="win"><strong>10 executive LinkedIn posts and 2 bylined reports</strong> for the Glacis founder in a two-month engagement</li>
           </ul>
           <a class="out" href="https://www.glacis.com/reports/ai-for-lean-procurement-teams">Bylined report &#8599;</a>
+          </div>
         </article>
       </div>
     </div>
@@ -392,9 +412,12 @@ internal teams at the same time.</p>
 
       <div class="cases">
         <article class="case">
+          <div class="case-head">
           <p class="case-meta">Documentation &middot; Messaging &middot; Customer stories</p>
           <h3>Content for people already using the product</h3>
-          <ul>
+          </div>
+          <div class="case-body">
+            <ul>
             <li>Wrote feature introductions, product walkthroughs, onboarding documentation, knowledge-base articles and release communication</li>
             <li>Worked with the CEO, product team and marketing
 leadership on feature messaging, launch communication, onboarding
@@ -406,6 +429,7 @@ setting scope and deadlines. Sections shipped in phases and went live as
  they were finished</li>
           </ul>
           <a class="out" href="https://www.glacis.com/reports/arena-swims-on-glacis">Arena customer story &#8599;</a>
+          </div>
         </article>
       </div>
     </div>
@@ -422,9 +446,12 @@ setting scope and deadlines. Sections shipped in phases and went live as
 
       <div class="cases">
         <article class="case">
+          <div class="case-head">
           <p class="case-meta">Editorial systems &amp; team</p>
           <h3>Editorial operations at 40+ articles a week</h3>
-          <ul>
+          </div>
+          <div class="case-body">
+            <ul>
             <li>Owned the editorial calendar, publishing targets and
 quarterly planning. Output was set against search demand, business goals
  and the team's measured capacity</li>
@@ -438,13 +465,17 @@ availability and past output, so quarterly targets matched what the team
             <li>Rebuilt publishing as an HTML-based workflow. Document-to-CMS upload dropped from 45 minutes to 3</li>
             <li class="win"><strong>The team published 38% more per week</strong>, and review standards held</li>
           </ul>
+          </div>
         </article>
 
         <article class="case">
+          <div class="case-head">
           <p class="case-meta">Self-initiated</p>
           <h3>The performance dashboard nobody asked for</h3>
           <p class="context">Nobody could trace content output to leads, meetings or pipeline. I built the dashboard on my own initiative.</p>
-          <ul>
+          </div>
+          <div class="case-body">
+            <ul>
             <li>Integrated GA4, Search Console, lead data, SQL signals, booked meetings, hours spent and article-level output into a single view</li>
             <li>Reported leads per article, meetings per article,
 conversion by format, and effort against return. These are the numbers
@@ -453,6 +484,7 @@ that decide a content budget</li>
             <li>The team used it to decide what to scale, refresh, rework or stop</li>
             <li class="win">The CEO recognized it company-wide. <strong>It led directly to my promotion to Content Strategy &amp; Operations Manager</strong></li>
           </ul>
+          </div>
         </article>
       </div>
     </div>
