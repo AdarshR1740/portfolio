@@ -1,196 +1,226 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adarsh R — B2B Content Marketing</title>
+<title>Adarsh R - B2B Content Marketing</title>
 <meta name="description" content="B2B content marketing across organic acquisition, demand generation, founder-led thought leadership, product content and editorial operations. Six years at StartUs Insights and Glacis.">
-<meta property="og:title" content="Adarsh R — B2B Content Marketing">
+<meta property="og:title" content="Adarsh R - B2B Content Marketing">
 <meta property="og:description" content="Organic acquisition, gated demand generation, founder-led content, product marketing and editorial operations at 40+ articles a week.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#00AB44">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Google+Sans+Code:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 :root{
-  /* palette derived from the CV accent #00AB44 */
-  --paper:#f4f7f2;
+  /* Exploding Topics-inspired: soft, rounded, shadow-driven - green accent kept */
+  --paper:#f4faf6;
   --raised:#ffffff;
-  --forest:#0e241a;
-  --muted:#4d6357;
-  --rule:#d6e2d4;
+  --ink:#13241c;
+  --muted:#5a6f64;
+  --rule:#e7efe9;
   --green:#00ab44;
   --green-ink:#05672c;
-  --wash:#e6f4ea;
-  --deep:#0b2e1c;
+  --wash:#e8f6ee;
+  --deep:#0d2418;
 
-  --sans:"Google Sans","Google Sans Text","Product Sans","DM Sans",system-ui,-apple-system,sans-serif;
-  --code:"Google Sans Code",ui-monospace,SFMono-Regular,monospace;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
 
   --pad:clamp(1.25rem,5vw,3rem);
-  --max:1060px;
+  --max:1080px;
+
+  --shadow:0 6px 24px rgba(20,60,40,.09);
+  --shadow-sm:0 2px 10px rgba(20,60,40,.06);
+  --shadow-lg:0 14px 40px rgba(20,60,40,.12);
+  --r-card:18px;
+  --r-pill:999px;
 }
 
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{
-  margin:0;background:var(--paper);color:var(--forest);
-  font-family:var(--sans);font-size:1.0625rem;line-height:1.6;
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:1.0625rem;line-height:1.65;
   -webkit-font-smoothing:antialiased;
 }
 a{color:inherit}
-h1,h2,h3{font-family:var(--sans);font-weight:700;letter-spacing:-.025em;line-height:1.06;margin:0}
+h1,h2,h3{font-family:var(--sans);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0}
 
 .wrap{max-width:var(--max);margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
 
+/* eyebrow → soft pill badge */
 .eyebrow{
-  font-family:var(--code);font-size:.7rem;font-weight:500;
-  letter-spacing:.13em;text-transform:uppercase;color:var(--green-ink);margin:0;
+  display:inline-block;font-size:.72rem;font-weight:700;
+  letter-spacing:.02em;color:var(--green-ink);margin:0;
+  background:var(--wash);padding:.4rem .8rem;border-radius:var(--r-pill);
 }
 
 /* ---------- masthead ---------- */
 .masthead{
-  border-bottom:1px solid var(--rule);position:sticky;top:0;z-index:20;
-  background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);
+  position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--paper) 82%,transparent);backdrop-filter:blur(12px);
 }
-.masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem var(--pad)}
-.wordmark{font-family:var(--code);font-size:.8rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase}
-.wordmark::before{content:"";display:inline-block;width:8px;height:8px;background:var(--green);margin-right:.6rem;vertical-align:1px}
-.masthead nav{display:flex;gap:1.15rem}
+.masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem var(--pad)}
+.wordmark{font-size:1.05rem;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center}
+.wordmark::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--green);margin-right:.55rem}
+.masthead nav{display:flex;gap:.4rem}
 .masthead nav a{
-  font-family:var(--code);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;
-  color:var(--muted);text-decoration:none;padding:.2rem 0;border-bottom:1.5px solid transparent;
+  font-size:.9rem;font-weight:600;
+  color:var(--muted);text-decoration:none;padding:.45rem .85rem;border-radius:var(--r-pill);
+  transition:background .18s,color .18s;
 }
-.masthead nav a:hover,.masthead nav a:focus-visible{color:var(--green-ink);border-bottom-color:var(--green)}
+.masthead nav a:hover,.masthead nav a:focus-visible{color:var(--green-ink);background:var(--wash)}
 @media(max-width:620px){.masthead nav a:nth-child(2),.masthead nav a:nth-child(3){display:none}}
 
 /* ---------- hero ---------- */
 .hero{padding-top:clamp(2.75rem,8vw,5.5rem);padding-bottom:clamp(2rem,4vw,3rem)}
-.hero h1{font-size:clamp(2.1rem,5.9vw,4rem);max-width:19ch;margin:1rem 0 0}
+.hero h1{font-size:clamp(2.1rem,5.9vw,4rem);max-width:19ch;margin:1.1rem 0 0;letter-spacing:-.03em}
 .hero h1 em{font-style:normal;color:var(--green-ink)}
-.dek{font-size:clamp(1.02rem,1.75vw,1.22rem);color:var(--muted);max-width:58ch;margin:1.4rem 0 0}
+.dek{font-size:clamp(1.05rem,1.75vw,1.24rem);color:var(--muted);max-width:58ch;margin:1.5rem 0 0}
+.dek a{color:var(--green-ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--wash)}
+.dek a:hover{border-bottom-color:var(--green)}
 
-/* ---------- number tiles ---------- */
+/* ---------- number tiles → soft rounded cards ---------- */
 .link{
-  background:var(--raised);border:1px solid var(--rule);
-  border-top:3px solid var(--green);padding:.9rem 1rem;
+  background:var(--raised);border-radius:var(--r-card);
+  box-shadow:var(--shadow-sm);padding:1.1rem 1.15rem;
   opacity:0;animation:rise .55s cubic-bezier(.2,.7,.3,1) forwards;animation-delay:calc(var(--i) * 90ms);
+  transition:box-shadow .2s,transform .2s;
 }
-.link b{display:block;font-family:var(--code);font-weight:600;font-size:1.3rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.link span{display:block;font-family:var(--code);font-size:.61rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-top:.3rem;line-height:1.4}
+.link:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.link b{display:block;font-weight:800;font-size:1.5rem;letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:var(--green-ink)}
+.link span{display:block;font-size:.78rem;font-weight:500;color:var(--muted);margin-top:.35rem;line-height:1.4}
 
 /* hero: capability spread */
 .spread{
   margin-top:clamp(2.25rem,5vw,3.25rem);
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:.35rem;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.75rem;
 }
 
 /* organic section: causal funnel */
-.chain{margin-top:1.75rem;display:flex;flex-wrap:wrap;align-items:stretch;gap:.35rem}
+.chain{margin-top:1.75rem;display:flex;flex-wrap:wrap;align-items:stretch;gap:.6rem}
 .chain .link{flex:1 1 145px}
 .arrow{
-  align-self:center;color:var(--green);font-size:.95rem;flex:none;
+  align-self:center;color:var(--green);font-size:1.2rem;flex:none;font-weight:700;
   opacity:0;animation:rise .55s ease forwards;animation-delay:calc(var(--i) * 90ms);
 }
 @media(max-width:720px){
   .chain{flex-direction:column}
   .arrow{transform:rotate(90deg);margin:0 auto}
 }
-@keyframes rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.link,.arrow,.node,.conn{animation:none;opacity:1}}
 
 .chain-note{
-  margin-top:1.1rem;font-family:var(--code);font-size:.68rem;letter-spacing:.06em;
-  text-transform:uppercase;color:var(--muted);
+  margin-top:1.3rem;font-size:.85rem;font-weight:500;
+  color:var(--muted);
 }
-.chain-note a{color:var(--green-ink);text-underline-offset:3px}
+.chain-note a{color:var(--green-ink);font-weight:600;text-decoration:none;text-underline-offset:3px}
+.chain-note a:hover{text-decoration:underline}
 
 /* ---------- sections ---------- */
-section{border-top:1px solid var(--rule)}
+section{margin-top:clamp(1rem,3vw,2rem)}
 .sec-head{padding-top:clamp(2.5rem,6vw,4rem)}
-.sec-head h2{font-size:clamp(1.5rem,3.1vw,2.15rem);margin-top:.6rem}
-.sec-head p.lede{margin:.85rem 0 0;color:var(--muted);max-width:56ch}
+.sec-head h2{font-size:clamp(1.6rem,3.1vw,2.3rem);margin-top:.85rem;letter-spacing:-.03em}
+.sec-head p.lede{margin:1rem 0 0;color:var(--muted);max-width:56ch;font-size:1.08rem}
 
-/* ---------- cases ---------- */
-.cases{padding-bottom:clamp(2.5rem,6vw,4rem)}
-.case{padding:1.9rem 0;border-bottom:1px solid var(--rule)}
-.case:last-child{border-bottom:0}
-.case-meta{font-family:var(--code);font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--green-ink);margin:0}
-.case h3{font-size:clamp(1.15rem,2.2vw,1.45rem);margin:.5rem 0 0;max-width:28ch}
-.context{margin:.8rem 0 0;color:var(--muted);max-width:60ch}
-.case ul{list-style:none;margin:1.05rem 0 0;padding:0;max-width:62ch}
-.case li{position:relative;padding-left:1.4rem;margin-bottom:.62rem}
-.case li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--green)}
-.case li.win::before{background:var(--forest)}
-.case li strong{font-weight:700;background:var(--wash);box-shadow:0 0 0 3px var(--wash)}
-.out{
-  display:inline-block;margin:1.2rem 1.2rem 0 0;
-  font-family:var(--code);font-size:.68rem;letter-spacing:.07em;text-transform:uppercase;
-  color:var(--green-ink);text-decoration:none;border-bottom:1.5px solid var(--green);padding-bottom:2px;
+/* ---------- cases → rounded panels ---------- */
+.cases{padding-bottom:clamp(2.5rem,6vw,4rem);margin-top:1.75rem;display:grid;gap:1.25rem}
+.case{
+  background:var(--raised);border-radius:var(--r-card);
+  box-shadow:var(--shadow-sm);padding:1.9rem 1.75rem;
 }
-.out:hover,.out:focus-visible{background:var(--wash)}
+.case-meta{font-size:.75rem;font-weight:700;color:var(--green-ink);margin:0;
+  background:var(--wash);display:inline-block;padding:.35rem .75rem;border-radius:var(--r-pill)}
+.case h3{font-size:clamp(1.2rem,2.2vw,1.5rem);margin:.85rem 0 0;max-width:28ch;letter-spacing:-.02em}
+.context{margin:.85rem 0 0;color:var(--muted);max-width:60ch}
+.case ul{list-style:none;margin:1.15rem 0 0;padding:0;max-width:62ch}
+.case li{position:relative;padding-left:1.55rem;margin-bottom:.7rem}
+.case li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--green)}
+.case li.win::before{background:var(--ink)}
+.case li strong{font-weight:700;background:var(--wash);border-radius:4px;box-shadow:0 0 0 3px var(--wash)}
+.out{
+  display:inline-flex;align-items:center;margin:1.35rem .75rem 0 0;
+  font-size:.82rem;font-weight:700;
+  color:var(--green-ink);text-decoration:none;
+  background:var(--wash);padding:.55rem 1rem;border-radius:var(--r-pill);
+  transition:background .18s,transform .18s;
+}
+.out:hover,.out:focus-visible{background:#d7efe0;transform:translateY(-1px)}
 
 /* ---------- reference quote ---------- */
-.reference{background:var(--wash);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.reference .wrap{padding-top:clamp(2.5rem,5vw,3.5rem);padding-bottom:clamp(2.5rem,5vw,3.5rem)}
+.reference{margin-top:clamp(1.5rem,4vw,2.5rem)}
+.reference .wrap{padding-top:clamp(1rem,3vw,2rem);padding-bottom:clamp(1rem,3vw,2rem)}
 .reference blockquote{
-  margin:1rem 0 0;font-size:clamp(1.2rem,2.6vw,1.75rem);
-  font-weight:500;letter-spacing:-.02em;line-height:1.28;max-width:24ch;
+  margin:0;background:var(--raised);border-radius:var(--r-card);box-shadow:var(--shadow);
+  padding:clamp(2rem,4vw,3rem);
+  font-size:clamp(1.3rem,2.6vw,1.9rem);
+  font-weight:600;letter-spacing:-.02em;line-height:1.3;max-width:none;position:relative;
 }
-.attrib{margin:1.35rem 0 0;font-family:var(--code);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.7}
-.attrib b{display:block;color:var(--forest);font-weight:600}
+.reference .eyebrow{margin-bottom:1rem}
+.attrib{margin:1.15rem 0 0;font-size:.85rem;font-weight:500;color:var(--muted);line-height:1.7;padding-left:clamp(2rem,4vw,3rem)}
+.attrib b{display:block;color:var(--ink);font-weight:700;font-size:1rem}
+.reference .out{margin-left:clamp(2rem,4vw,3rem)}
 
-/* ---------- systems ---------- */
-.rail{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;margin-top:1.75rem}
+/* ---------- systems: pipeline rail → rounded pills ---------- */
+.rail{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:1.75rem}
 .node{
-  font-family:var(--code);font-size:.66rem;letter-spacing:.05em;text-transform:uppercase;
-  padding:.48rem .68rem;border:1px solid var(--rule);background:var(--raised);white-space:nowrap;
+  font-size:.78rem;font-weight:600;
+  padding:.55rem .9rem;border-radius:var(--r-pill);background:var(--raised);
+  box-shadow:var(--shadow-sm);white-space:nowrap;
   opacity:0;animation:rise .5s cubic-bezier(.2,.7,.3,1) forwards;animation-delay:calc(var(--i) * 55ms);
 }
-.node.gate{border-color:var(--green);background:var(--wash);color:var(--green-ink);font-weight:600}
-.node.gate::before{content:"◆";margin-right:.4rem;font-size:.56rem;vertical-align:1px}
-.conn{width:12px;height:1px;background:var(--rule);flex:none;opacity:0;animation:rise .5s ease forwards;animation-delay:calc(var(--i) * 55ms)}
+.node.gate{background:var(--green);color:#fff;font-weight:700;box-shadow:0 4px 14px rgba(0,171,68,.3)}
+.node.gate::before{content:"●";margin-right:.4rem;font-size:.5rem;vertical-align:2px}
+.conn{width:14px;height:2px;border-radius:2px;background:var(--rule);flex:none;opacity:0;animation:rise .5s ease forwards;animation-delay:calc(var(--i) * 55ms)}
 @media(max-width:680px){
   .rail{flex-direction:column;align-items:stretch}
-  .node{white-space:normal}
-  .conn{width:1px;height:10px;margin-left:1rem}
+  .node{white-space:normal;text-align:center}
+  .conn{width:2px;height:12px;margin-left:auto;margin-right:auto}
 }
-.caption{margin-top:1.1rem;font-family:var(--code);font-size:.65rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.caption a{color:var(--green-ink)}
+.caption{margin-top:1.3rem;font-size:.82rem;font-weight:500;color:var(--muted)}
+.caption a{color:var(--green-ink);font-weight:600;text-decoration:none}
+.caption a:hover{text-decoration:underline}
 
 .grid{
-  display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule);
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  display:grid;gap:1.1rem;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
   margin:2.25rem 0 clamp(2.5rem,6vw,4rem);
 }
-.card{background:var(--raised);padding:1.45rem 1.3rem}
-.card .spec{margin:0 0 .5rem;font-family:var(--code);font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;color:var(--green-ink)}
-.card h3{font-size:1rem;letter-spacing:-.015em}
-.card p{margin:.55rem 0 0;font-size:.92rem;color:var(--muted)}
+.card{background:var(--raised);border-radius:var(--r-card);box-shadow:var(--shadow-sm);padding:1.6rem 1.5rem;transition:box-shadow .2s,transform .2s}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.card .spec{margin:0 0 .7rem;font-size:.72rem;font-weight:700;color:var(--green-ink);
+  background:var(--wash);display:inline-block;padding:.3rem .7rem;border-radius:var(--r-pill)}
+.card h3{font-size:1.1rem;letter-spacing:-.02em}
+.card p{margin:.65rem 0 0;font-size:.95rem;color:var(--muted)}
 
 /* ---------- process ---------- */
-.process{padding-bottom:clamp(2.5rem,6vw,4rem)}
-.step{display:grid;grid-template-columns:3.25rem 1fr;gap:1.5rem;padding:1.4rem 0;border-bottom:1px solid var(--rule)}
-.step:last-child{border-bottom:0}
-.step .num{font-family:var(--code);font-size:.78rem;font-weight:600;color:var(--green);padding-top:.3rem;font-variant-numeric:tabular-nums}
-.step h3{font-size:1.05rem}
-.step p{margin:.4rem 0 0;color:var(--muted);max-width:56ch}
-@media(max-width:640px){.step{grid-template-columns:2.5rem 1fr;gap:1rem}}
+.process{padding-bottom:clamp(2.5rem,6vw,4rem);margin-top:1.75rem;display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:3.5rem 1fr;gap:1.5rem;
+  background:var(--raised);border-radius:var(--r-card);box-shadow:var(--shadow-sm);padding:1.5rem 1.6rem;
+}
+.step .num{font-size:1.4rem;font-weight:800;color:var(--green);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.step h3{font-size:1.15rem;letter-spacing:-.02em}
+.step p{margin:.5rem 0 0;color:var(--muted);max-width:56ch}
+@media(max-width:640px){.step{grid-template-columns:2.75rem 1fr;gap:1rem;padding:1.3rem}}
 
 /* ---------- footer ---------- */
-footer{border-top:1px solid var(--rule);background:var(--deep);color:var(--paper)}
+footer{margin-top:clamp(1.5rem,4vw,2.5rem);background:var(--deep);color:var(--paper);border-radius:clamp(1.5rem,4vw,2.5rem) clamp(1.5rem,4vw,2.5rem) 0 0}
 footer .wrap{padding-top:clamp(2.5rem,6vw,4rem);padding-bottom:clamp(2.5rem,6vw,4rem)}
-footer .eyebrow{color:#7fd3a0}
-footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
-.contact{display:flex;flex-wrap:wrap;gap:.65rem 2rem;margin-top:1.85rem}
+footer .eyebrow{color:#8fe0b0;background:rgba(143,224,176,.12)}
+footer h2{font-size:clamp(1.6rem,3.6vw,2.4rem);max-width:19ch;margin-top:1.15rem;letter-spacing:-.03em}
+.contact{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.95rem}
 .contact a{
-  font-family:var(--code);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;
-  color:var(--paper);text-decoration:none;border-bottom:1.5px solid rgba(244,247,242,.3);padding-bottom:3px;
+  font-size:.85rem;font-weight:600;
+  color:var(--paper);text-decoration:none;
+  background:rgba(244,247,242,.09);padding:.6rem 1.1rem;border-radius:var(--r-pill);
+  transition:background .18s;
 }
-.contact a:hover,.contact a:focus-visible{border-bottom-color:var(--green)}
-.colophon{margin-top:2.5rem;font-family:var(--code);font-size:.62rem;letter-spacing:.07em;text-transform:uppercase;color:rgba(244,247,242,.5)}
+.contact a:hover,.contact a:focus-visible{background:rgba(0,171,68,.35)}
+.colophon{margin-top:2.5rem;font-size:.8rem;font-weight:500;color:rgba(244,247,242,.55)}
 
 :focus-visible{outline:2px solid var(--green);outline-offset:3px}
 </style>
@@ -220,7 +250,7 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
       Organic acquisition, gated demand generation, founder-led thought leadership, product
       content, and the editorial operations behind all of it. Most recently at StartUs Insights
       and Glacis. I build AI content pipelines on n8n as well;
-      <a href="#systems" style="color:var(--green-ink)">those are further down the page</a>.
+      <a href="#systems">those are further down the page</a>.
     </p>
 
     <div class="spread">
@@ -243,7 +273,9 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
       <div class="sec-head">
         <p class="eyebrow">StartUs Insights</p>
         <h2>Organic acquisition</h2>
-        <p class="lede">StartUs Insights sells innovation-intelligence software to enterprise innovation teams. Buyers found the product through the blog. Nobody could say which articles brought them in.</p>
+        <p class="lede">StartUs Insights sells innovation-intelligence
+software to enterprise innovation teams. Buyers found the product
+through the blog. Nobody could say which articles brought them in.</p>
       </div>
 
       <div class="chain">
@@ -263,9 +295,16 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
           <p class="case-meta">SEO, AEO &amp; topical authority</p>
           <h3>The blog that produced 60% of meetings</h3>
           <ul>
-            <li>Designed 70 topic clusters, each with a pillar page, supporting articles and internal links between them. Every article was mapped to a search intent: informational, comparison, or solution-oriented</li>
-            <li>Managed optimization across 3,000+ keywords. Ranking data, impressions, CTR and conversion signals decided what got updated and when</li>
-            <li>Structured articles for featured snippets and answer boxes — definition-led intros, comparison tables, FAQ sections, list formatting. These earned 50+ snippet placements</li>
+            <li>Designed 70 topic clusters, each with a pillar page,
+supporting articles and internal links between them. Every article was
+mapped to a search intent: informational, comparison, or
+solution-oriented</li>
+            <li>Managed optimization across 3,000+ keywords. Ranking
+data, impressions, CTR and conversion signals decided what got updated
+and when</li>
+            <li>Structured articles for featured snippets and answer
+boxes - definition-led intros, comparison tables, FAQ sections, list
+formatting. These earned 50+ snippet placements</li>
             <li>Built the same articles to be citation-ready for LLM-driven tools, through EEAT alignment and structured formatting</li>
             <li>Ran refresh cycles across top-performing pages to hold their rankings and lead volume</li>
             <li class="win"><strong>120K monthly visits, ~800 MQLs a month, and roughly 60% of all monthly meetings.</strong> 85% of organic leads came from the blog, at a conversion rate above 0.50%</li>
@@ -291,11 +330,17 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
           <p class="case-meta">Gated assets · Newsletter · Conversion</p>
           <h3>Turning readers into meetings</h3>
           <ul>
-            <li>Positioned reports, matrices and whitepapers as gated assets inside the content funnel, so each research piece had a defined job in lead capture</li>
+            <li>Positioned reports, matrices and whitepapers as gated
+assets inside the content funnel, so each research piece had a defined
+job in lead capture</li>
             <li>Owned the weekly newsletter for 12,000+ subscribers and used it as a primary channel for product positioning</li>
             <li>Ran experiments across CTA copy, CTA placement, gated offers, landing pages, and demo and free-trial conversion paths</li>
-            <li>At Glacis, researched and wrote two gated reports on purchase-order automation and exception management for a technical procurement audience</li>
-            <li>Modeled channel economics and cost-per-meeting for the Glacis CEO, with a bucket-level topic calendar and a phased budget approval structure</li>
+            <li>At Glacis, researched and wrote two gated reports on
+purchase-order automation and exception management for a technical
+procurement audience</li>
+            <li>Modeled channel economics and cost-per-meeting for the
+Glacis CEO, with a bucket-level topic calendar and a phased budget
+approval structure</li>
             <li class="win"><strong>12,000+ newsletter subscribers and ~800 MQLs a month</strong> from the content funnel at StartUs Insights</li>
           </ul>
           <a class="out" href="https://www.glacis.com/reports/ai-for-lean-procurement-teams">AI for Lean Procurement Teams ↗</a>
@@ -322,7 +367,9 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
             <li>Ghostwrote ten LinkedIn posts for the Glacis founder, aimed at VP and Director-level supply chain and procurement buyers</li>
             <li>Wrote his gated reports under his byline, which meant holding the same voice across long-form and social</li>
             <li>For a retail-tech founder, wrote LinkedIn posts positioning digital receipts as a retail media channel</li>
-            <li>Built a belief-inventory method for writing in a founder's voice on subjects where I had no firsthand experience, starting from what the audience already believes</li>
+            <li>Built a belief-inventory method for writing in a
+founder's voice on subjects where I had no firsthand experience,
+starting from what the audience already believes</li>
             <li>At StartUs Insights, worked with the CEO on feature messaging, launch communication and client emails</li>
             <li class="win"><strong>10 executive LinkedIn posts and 2 bylined reports</strong> for the Glacis founder in a two-month engagement</li>
           </ul>
@@ -338,7 +385,9 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
       <div class="sec-head">
         <p class="eyebrow">StartUs Insights &amp; Glacis</p>
         <h2>Product and customer content</h2>
-        <p class="lede">Five years as the subject-matter expert on a proprietary B2B platform, writing for enterprise users, prospects and internal teams at the same time.</p>
+        <p class="lede">Five years as the subject-matter expert on a
+proprietary B2B platform, writing for enterprise users, prospects and
+internal teams at the same time.</p>
       </div>
 
       <div class="cases">
@@ -347,10 +396,14 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
           <h3>Content for people already using the product</h3>
           <ul>
             <li>Wrote feature introductions, product walkthroughs, onboarding documentation, knowledge-base articles and release communication</li>
-            <li>Worked with the CEO, product team and marketing leadership on feature messaging, launch communication, onboarding language and product positioning</li>
+            <li>Worked with the CEO, product team and marketing
+leadership on feature messaging, launch communication, onboarding
+language and product positioning</li>
             <li>Wrote customer case studies, whitepapers and press releases for sales enablement and media coverage</li>
             <li>At Glacis, wrote the Arena customer story and 8+ website pages</li>
-            <li>Ran the Glacis website redesign with the developer, setting scope and deadlines. Sections shipped in phases and went live as they were finished</li>
+            <li>Ran the Glacis website redesign with the developer,
+setting scope and deadlines. Sections shipped in phases and went live as
+ they were finished</li>
           </ul>
           <a class="out" href="https://www.glacis.com/reports/arena-swims-on-glacis">Arena customer story ↗</a>
         </article>
@@ -372,9 +425,15 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
           <p class="case-meta">Editorial systems &amp; team</p>
           <h3>Editorial operations at 40+ articles a week</h3>
           <ul>
-            <li>Owned the editorial calendar, publishing targets and quarterly planning. Output was set against search demand, business goals and the team's measured capacity</li>
-            <li>Wrote the SOPs, templates, quality frameworks and writing guidelines covering SEO, internal linking, EEAT, refreshes, rewrites and LLM-assisted drafting</li>
-            <li>Built capacity-planning dashboards from real availability and past output, so quarterly targets matched what the team could deliver</li>
+            <li>Owned the editorial calendar, publishing targets and
+quarterly planning. Output was set against search demand, business goals
+ and the team's measured capacity</li>
+            <li>Wrote the SOPs, templates, quality frameworks and
+writing guidelines covering SEO, internal linking, EEAT, refreshes,
+rewrites and LLM-assisted drafting</li>
+            <li>Built capacity-planning dashboards from real
+availability and past output, so quarterly targets matched what the team
+ could deliver</li>
             <li>Ran onboarding, OKRs and performance reviews. Trained six team members through process changes</li>
             <li>Rebuilt publishing as an HTML-based workflow. Document-to-CMS upload dropped from 45 minutes to 3</li>
             <li class="win"><strong>The team published 38% more per week</strong>, and review standards held</li>
@@ -387,7 +446,9 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
           <p class="context">Nobody could trace content output to leads, meetings or pipeline. I built the dashboard on my own initiative.</p>
           <ul>
             <li>Integrated GA4, Search Console, lead data, SQL signals, booked meetings, hours spent and article-level output into a single view</li>
-            <li>Reported leads per article, meetings per article, conversion by format, and effort against return. These are the numbers that decide a content budget</li>
+            <li>Reported leads per article, meetings per article,
+conversion by format, and effort against return. These are the numbers
+that decide a content budget</li>
             <li>Rebuilt it monthly for twelve months. Each version added a data source or made a metric easier to act on</li>
             <li>The team used it to decide what to scale, refresh, rework or stop</li>
             <li class="win">The CEO recognized it company-wide. <strong>It led directly to my promotion to Content Strategy &amp; Operations Manager</strong></li>
@@ -400,13 +461,14 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
   <!-- REFERENCE -->
   <div class="reference" id="reference">
     <div class="wrap">
+      <blockquote>
       <p class="eyebrow">Reference</p>
-      <blockquote>“A strategic and operational leader with a strong analytical mindset and excellent execution skills.”</blockquote>
+      “A strategic and operational leader with a strong analytical mindset and excellent execution skills.”</blockquote>
       <p class="attrib">
         <b>Susi Wallner</b>
         Chief Communication Officer, StartUs GmbH · Vienna
       </p>
-      <a class="out" href="reference-letter.pdf">Read the full reference letter ↗</a>
+      <a class="out" href="https://adarshr1740.github.io/portfolio/reference-letter.pdf">Read the full reference letter ↗</a>
     </div>
   </div>
 
@@ -416,22 +478,25 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
       <div class="sec-head">
         <p class="eyebrow">Built on my own time</p>
         <h2>AI content systems</h2>
-        <p class="lede">These run on self-hosted n8n and the workflows are documented on GitHub. Research, drafting and formatting are automated. The decisions that are expensive to get wrong sit behind a person.</p>
+        <p class="lede">These run on self-hosted n8n and the workflows
+are documented on GitHub. Research, drafting and formatting are
+automated. The decisions that are expensive to get wrong sit behind a
+person.</p>
       </div>
 
       <div class="rail" role="img" aria-label="Content generation pipeline: topic intake, intent analysis, SERP research, gap analysis, human checkpoint to select gaps, angle generation, human checkpoint to approve angle, outline options, human checkpoint to approve outline, section drafting, editorial audit, publish.">
-        <span class="node"      style="--i:0">Topic intake</span><span class="conn" style="--i:1"></span>
-        <span class="node"      style="--i:2">Intent analysis</span><span class="conn" style="--i:3"></span>
-        <span class="node"      style="--i:4">SERP research</span><span class="conn" style="--i:5"></span>
-        <span class="node"      style="--i:6">Gap analysis</span><span class="conn" style="--i:7"></span>
+        <span class="node" style="--i:0">Topic intake</span><span class="conn" style="--i:1"></span>
+        <span class="node" style="--i:2">Intent analysis</span><span class="conn" style="--i:3"></span>
+        <span class="node" style="--i:4">SERP research</span><span class="conn" style="--i:5"></span>
+        <span class="node" style="--i:6">Gap analysis</span><span class="conn" style="--i:7"></span>
         <span class="node gate" style="--i:8">Human: select gaps</span><span class="conn" style="--i:9"></span>
-        <span class="node"      style="--i:10">Angle generation</span><span class="conn" style="--i:11"></span>
+        <span class="node" style="--i:10">Angle generation</span><span class="conn" style="--i:11"></span>
         <span class="node gate" style="--i:12">Human: approve angle</span><span class="conn" style="--i:13"></span>
-        <span class="node"      style="--i:14">Outline options</span><span class="conn" style="--i:15"></span>
+        <span class="node" style="--i:14">Outline options</span><span class="conn" style="--i:15"></span>
         <span class="node gate" style="--i:16">Human: approve outline</span><span class="conn" style="--i:17"></span>
-        <span class="node"      style="--i:18">Section drafting</span><span class="conn" style="--i:19"></span>
-        <span class="node"      style="--i:20">Editorial audit</span><span class="conn" style="--i:21"></span>
-        <span class="node"      style="--i:22">Publish</span>
+        <span class="node" style="--i:18">Section drafting</span><span class="conn" style="--i:19"></span>
+        <span class="node" style="--i:20">Editorial audit</span><span class="conn" style="--i:21"></span>
+        <span class="node" style="--i:22">Publish</span>
       </div>
       <p class="caption">
         Complete Content Generation Workflow · 76 nodes · 3 human checkpoints ·
@@ -442,22 +507,35 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
         <div class="card">
           <p class="spec">76 nodes · 3 checkpoints</p>
           <h3>Content generation workflow</h3>
-          <p>A topic goes in and an audited draft comes out. Research, gap analysis, angle generation and section-by-section drafting are automated. The editor still selects which gaps matter, which angle to pursue and which outline to commit to. Persona, EEAT standards and voice guides load from disk. Swap the docs, change the output.</p>
+          <p>A topic goes in and an audited draft comes out. Research,
+gap analysis, angle generation and section-by-section drafting are
+automated. The editor still selects which gaps matter, which angle to
+pursue and which outline to commit to. Persona, EEAT standards and voice
+ guides load from disk. Swap the docs, change the output.</p>
         </div>
         <div class="card">
           <p class="spec">17 nodes · Sheets-triggered</p>
           <h3>Content Engine 2.0</h3>
-          <p>Watches the editorial calendar in Google Sheets. For each new keyword it generates a slug, creates the Drive folder, runs SERP analysis and produces an SEO brief against the target-audience document. Planning stays in Google Sheets, so the team learns no new tool.</p>
+          <p>Watches the editorial calendar in Google Sheets. For each
+new keyword it generates a slug, creates the Drive folder, runs SERP
+analysis and produces an SEO brief against the target-audience document.
+ Planning stays in Google Sheets, so the team learns no new tool.</p>
         </div>
         <div class="card">
           <p class="spec">13 nodes · 4 providers</p>
           <h3>LLM chain router</h3>
-          <p>A reusable sub-workflow routes each AI task to Ollama, Gemini, Claude or GPT by cost and quality requirement, then normalizes the response. Model assignments change in one place instead of across 76 nodes.</p>
+          <p>A reusable sub-workflow routes each AI task to Ollama,
+Gemini, Claude or GPT by cost and quality requirement, then normalizes
+the response. Model assignments change in one place instead of across 76
+ nodes.</p>
         </div>
         <div class="card">
           <p class="spec">Python · Playwright</p>
           <h3>Job market scraper</h3>
-          <p>Extracts structured listings from search results and posts straight to an n8n webhook to trigger downstream automation. A persistent browser profile and randomized pacing solved the rate-limiting problem. The architecture extends to other job boards.</p>
+          <p>Extracts structured listings from search results and posts
+straight to an n8n webhook to trigger downstream automation. A
+persistent browser profile and randomized pacing solved the
+rate-limiting problem. The architecture extends to other job boards.</p>
         </div>
       </div>
     </div>
@@ -476,14 +554,19 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
           <span class="num">01</span>
           <div>
             <h3>Spot the gap</h3>
-            <p>Find what is missing or broken, usually something nobody has been assigned to fix. Nobody could trace content output to pipeline at StartUs, so I built the dashboard.</p>
+            <p>Find what is missing or broken, usually something nobody
+has been assigned to fix. Nobody could trace content output to pipeline
+at StartUs, so I built the dashboard.</p>
           </div>
         </div>
         <div class="step">
           <span class="num">02</span>
           <div>
             <h3>Build the system</h3>
-            <p>Design something repeatable and measurable, so a new writer can pick it up in a week without asking anyone. SOPs, templates, quality frameworks and capacity plans are what made 40+ articles a week possible.</p>
+            <p>Design something repeatable and measurable, so a new
+writer can pick it up in a week without asking anyone. SOPs, templates,
+quality frameworks and capacity plans are what made 40+ articles a week
+possible.</p>
           </div>
         </div>
         <div class="step">
@@ -497,7 +580,9 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
           <span class="num">04</span>
           <div>
             <h3>Scale</h3>
-            <p>Fund the formats that keep producing. I wrote one cornerstone article to test the format. It became the top-performing page on the site within a month, and the format got budget.</p>
+            <p>Fund the formats that keep producing. I wrote one
+cornerstone article to test the format. It became the top-performing
+page on the site within a month, and the format got budget.</p>
           </div>
         </div>
       </div>
@@ -515,11 +600,12 @@ footer h2{font-size:clamp(1.55rem,3.6vw,2.35rem);max-width:19ch;margin-top:1rem}
       <a href="https://www.linkedin.com/in/adarsh-r-11a13112a/">LinkedIn</a>
       <a href="https://github.com/AdarshR1740">GitHub</a>
       <a href="https://www.startus-insights.com/authors/adarsh-r/">Published archive</a>
-      <a href="resume.pdf">Download CV</a>
+      <a href="https://adarshr1740.github.io/portfolio/resume.pdf">Download CV</a>
     </div>
     <p class="colophon">Adarsh R · Trivandrum, Kerala · Working remotely</p>
   </div>
 </footer>
 
-</body>
-</html>
+
+
+</body></html>
