@@ -292,6 +292,26 @@ footer h2{font-size:clamp(1.6rem,3.6vw,2.4rem);max-width:19ch;margin-top:1.15rem
 .career-item .role{font-size:.95rem;font-weight:800;letter-spacing:-.02em}
 .career .out{margin:0;margin-left:auto}
 @media(max-width:620px){.career .out{margin-left:0}}
+.tl{flex:0 0 100%;margin:.25rem 0 0;padding:1.1rem 0 0;border-top:1px solid var(--rule);list-style:none}
+.tl-row{display:grid;grid-template-columns:15.5rem 1fr;gap:.35rem 1.25rem;align-items:center;margin:0 0 .85rem}
+.tl-row--axis{margin:0 0 .5rem}
+.tl-name{font-size:.9rem;font-weight:800;letter-spacing:-.01em;line-height:1.25}
+.tl-name small{display:block;margin-top:.15rem;font-size:.75rem;font-weight:600;color:var(--muted);letter-spacing:0}
+.tl-track{position:relative;height:14px;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-pill)}
+.tl-bar{position:absolute;top:-1px;bottom:-1px;min-width:10px;background:var(--green);border-radius:var(--r-pill)}
+.tl-bar--glacis{background:var(--green-ink)}
+.tl-bar--free{background:#9ccdb0}
+.tl-axis{position:relative;height:1rem}
+.tl-axis span{position:absolute;top:0;font-size:.7rem;font-weight:700;color:var(--muted);transform:translateX(-50%);font-variant-numeric:tabular-nums}
+@media(max-width:620px){.tl-row{grid-template-columns:1fr}.tl-row--axis>span{display:none}}
+.hours{margin:0 0 1.6rem;padding:1.1rem 1.25rem;background:var(--paper);border:1px solid var(--rule);border-radius:14px}
+.hours figcaption{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .8rem}
+.hours-row{display:grid;grid-template-columns:9.5rem 1fr;gap:.3rem .9rem;align-items:center;margin:0 0 .6rem}
+.hours-row:last-child{margin-bottom:0}
+.hours-label{font-size:.88rem;font-weight:700}
+.hours-bar{height:26px;border-radius:8px;background:var(--green);color:#fff;font-size:.8rem;font-weight:800;display:flex;align-items:center;justify-content:flex-end;padding:0 .6rem;font-variant-numeric:tabular-nums}
+.hours-bar--ai{background:var(--green-ink)}
+@media(max-width:620px){.hours-row{grid-template-columns:1fr}}
 .tools{background:var(--raised);border-radius:var(--r-card);box-shadow:var(--shadow-sm);padding:1.25rem 1.5rem;margin:1.75rem 0 clamp(2.5rem,6vw,4rem)}
 .tools-row{display:grid;grid-template-columns:11rem 1fr;gap:.5rem 1.5rem;align-items:start;padding:.85rem 0;border-top:1px solid var(--rule)}
 .tools-row:first-child{border-top:0}
@@ -422,6 +442,14 @@ footer h2{font-size:clamp(1.6rem,3.6vw,2.4rem);max-width:19ch;margin-top:1.15rem
         </li>
       </ul>
       <a class="out" href="https://www.startus-insights.com/authors/adarsh-r/" target="_blank" rel="noopener noreferrer">Published archive &#8599;</a>
+      <ol class="tl" aria-label="Career timeline, June 2020 to July 2026">
+        <li class="tl-row tl-row--axis" aria-hidden="true"><span></span><div class="tl-axis"><span style="left:9.46%">2021</span><span style="left:25.68%">2022</span><span style="left:41.89%">2023</span><span style="left:58.11%">2024</span><span style="left:74.32%">2025</span><span style="left:90.54%">2026</span></div></li>
+        <li class="tl-row"><div class="tl-name">Freelance writer<small>Jun - Dec 2020</small></div><div class="tl-track" aria-hidden="true"><div class="tl-bar tl-bar--free" style="left:0;width:9.46%"></div></div></li>
+        <li class="tl-row"><div class="tl-name">Technology Content Writer<small>StartUs Insights &middot; Jan 2021 - Nov 2022</small></div><div class="tl-track" aria-hidden="true"><div class="tl-bar" style="left:9.46%;width:31.08%"></div></div></li>
+        <li class="tl-row"><div class="tl-name">Content Manager<small>StartUs Insights &middot; Dec 2022 - Nov 2023</small></div><div class="tl-track" aria-hidden="true"><div class="tl-bar" style="left:40.54%;width:16.22%"></div></div></li>
+        <li class="tl-row"><div class="tl-name">Content Strategy &amp; Operations Manager<small>StartUs Insights &middot; Dec 2023 - Feb 2026</small></div><div class="tl-track" aria-hidden="true"><div class="tl-bar" style="left:56.76%;width:36.49%"></div></div></li>
+        <li class="tl-row"><div class="tl-name">Content Marketer, contract<small>Glacis &middot; May - Jul 2026</small></div><div class="tl-track" aria-hidden="true"><div class="tl-bar tl-bar--glacis" style="left:95.95%;width:4.05%"></div></div></li>
+      </ol>
     </div>
   </div>
 
@@ -646,6 +674,12 @@ that decide a content budget</li>
           <p class="context">What happened to the cornerstone format, including how it ended.</p>
           </div>
           <div class="case-body">
+            <figure class="hours">
+              <figcaption>Production time per cornerstone article, approx. hours</figcaption>
+              <div class="hours-row"><span class="hours-label">First article, fully manual</span><div class="hours-bar" style="width:100%">~60 h</div></div>
+              <div class="hours-row"><span class="hours-label">Second article</span><div class="hours-bar" style="width:58%">~35 h</div></div>
+              <div class="hours-row"><span class="hours-label">Once AI-assisted</span><div class="hours-bar hours-bar--ai" style="width:25%">~15 h</div></div>
+            </figure>
             <ul>
             <li>The first cornerstone article topped the blog within a month, and its gated resource passed 2,000 downloads. The format then grew to 50+ articles</li>
             <li>My AI guidelines over-specified sound, structure and sources. Drafts came out templated and began to sound alike</li>
