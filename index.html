@@ -206,6 +206,8 @@ section{margin-top:clamp(1rem,3vw,2rem)}
   grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
   margin:2.25rem 0 clamp(2.5rem,6vw,4rem);
 }
+.grid--2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:620px){.grid--2{grid-template-columns:1fr}}
 .card{background:var(--raised);border-radius:var(--r-card);box-shadow:var(--shadow-sm);padding:1.6rem 1.5rem;transition:box-shadow .2s,transform .2s}
 .card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
 .card .spec{margin:0 0 .7rem;font-size:.72rem;font-weight:700;color:var(--green-ink);
@@ -290,6 +292,13 @@ footer h2{font-size:clamp(1.6rem,3.6vw,2.4rem);max-width:19ch;margin-top:1.15rem
 .career-item .role{font-size:.95rem;font-weight:800;letter-spacing:-.02em}
 .career .out{margin:0;margin-left:auto}
 @media(max-width:620px){.career .out{margin-left:0}}
+.tools{background:var(--raised);border-radius:var(--r-card);box-shadow:var(--shadow-sm);padding:1.25rem 1.5rem;margin:1.75rem 0 clamp(2.5rem,6vw,4rem)}
+.tools-row{display:grid;grid-template-columns:11rem 1fr;gap:.5rem 1.5rem;align-items:start;padding:.85rem 0;border-top:1px solid var(--rule)}
+.tools-row:first-child{border-top:0}
+.tools-row dt{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:.35rem}
+.tools-row dd{margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.tools-row dd span{font-size:.88rem;font-weight:700;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r-pill);padding:.3rem .85rem}
+@media(max-width:620px){.tools-row{grid-template-columns:1fr}.tools-row dt{padding-top:0}}
 
 /* ---------- AI systems: workflow figures ---------- */
 .sysgrid{margin:2.25rem 0 clamp(2.5rem,6vw,4rem);display:grid;gap:1.25rem}
@@ -329,7 +338,7 @@ footer h2{font-size:clamp(1.6rem,3.6vw,2.4rem);max-width:19ch;margin-top:1.15rem
       Organic acquisition, gated demand generation, founder-led thought leadership, product
       content, and the editorial operations behind all of it. Most recently at StartUs Insights
       and Glacis. I build AI content pipelines on n8n as well;
-      <a href="#systems">those are further down the page</a>.
+      <a href="#systems">those</a> and <a href="#built">the tools I built</a> are further down the page.
     </p>
 
     <div class="spread">
@@ -728,6 +737,40 @@ rate-limiting problem. The architecture extends to other job boards.</p>
     </div>
   </section>
 
+  <!-- BUILT TOOLS -->
+  <section id="built">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Built</p>
+        <h2>Tools I built for my own content work</h2>
+        <p class="lede">Beyond the n8n pipelines above. Each one was designed and built with AI coding tools, to fix a problem I kept hitting.</p>
+      </div>
+
+      <div class="grid grid--2">
+        <article class="card">
+          <p class="spec">In development</p>
+          <h3>Writ</h3>
+          <p>A writing workflow for expert-led content. A brief becomes a reader contract, sourced research, an outline and section briefs. The writer then writes by hand. Checks run against the approved research, and every finished piece carries an audit trail. Voice rules are learned from the writer's own edits.</p>
+        </article>
+        <article class="card">
+          <p class="spec">In development</p>
+          <h3>Writ in Claude</h3>
+          <p>Connects Writ to Claude. Claude reads a section's brief, talking points, approved research and the company's voice from Writ. It drafts on the writer's own Claude subscription and saves the draft back for the writer to review. Writ's access rules still apply.</p>
+        </article>
+        <article class="card">
+          <p class="spec">Built</p>
+          <h3>Lead workflow</h3>
+          <p>Turns Apollo company exports into a ranked shortlist and a HubSpot import file. It reads each company's website, blog and careers page, scores it against a fit checklist, and gives a review screen for the final call. Cuts manual research on outreach lists.</p>
+        </article>
+        <article class="card">
+          <p class="spec">Built</p>
+          <h3>LinkedIn lead extractor</h3>
+          <p>Takes a LinkedIn company URL and returns company and founder details. It finds the official website, reads its about and team pages, and extracts the facts with a language model. Each result carries a confidence level and source links, and exports to CSV or JSON.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- METHOD -->
   <section id="approach">
     <div class="wrap">
@@ -775,6 +818,23 @@ needs a check that writers still apply their own judgement.</p>
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Tools</p>
+        <h2>What I work with</h2>
+      </div>
+      <dl class="tools">
+        <div class="tools-row"><dt>SEO and analytics</dt><dd><span>Ahrefs</span><span>Semrush</span><span>Google Search Console</span><span>GA4</span><span>Looker Studio</span><span>Google Sheets</span><span>Excel</span></dd></div>
+        <div class="tools-row"><dt>Publishing and email</dt><dd><span>WordPress</span><span>Prismic</span><span>Mailchimp</span></dd></div>
+        <div class="tools-row"><dt>Automation and data</dt><dd><span>n8n</span><span>Airtable</span><span>SerpAPI</span><span>Python (AI-assisted)</span><span>Google Apps Script (AI-assisted)</span></dd></div>
+        <div class="tools-row"><dt>AI assistants</dt><dd><span>Claude</span><span>Claude Code</span><span>Gemini</span><span>Antigravity</span><span>ChatGPT</span><span>Perplexity</span></dd></div>
+        <div class="tools-row"><dt>Local AI</dt><dd><span>Ollama</span><span>LM Studio</span><span>llama.cpp</span><span>ComfyUI</span></dd></div>
+        <div class="tools-row"><dt>Design and ops</dt><dd><span>Canva</span><span>Photoshop</span><span>Premiere Pro</span><span>Trello</span><span>Google Workspace</span></dd></div>
+      </dl>
     </div>
   </section>
 
