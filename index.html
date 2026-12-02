@@ -306,9 +306,9 @@ footer h2{font-size:clamp(1.6rem,3.6vw,2.4rem);max-width:19ch;margin-top:1.15rem
 @media(max-width:620px){.tl-row{grid-template-columns:1fr}.tl-row--axis>span{display:none}}
 .hours{margin:0 0 1.6rem;padding:1.1rem 1.25rem;background:var(--paper);border:1px solid var(--rule);border-radius:14px}
 .hours figcaption{font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 .8rem}
-.hours-row{display:grid;grid-template-columns:9.5rem 1fr;gap:.3rem .9rem;align-items:center;margin:0 0 .6rem}
+.hours-row{display:grid;grid-template-columns:11rem 1fr;gap:.3rem .9rem;align-items:center;margin:0 0 .6rem}
 .hours-row:last-child{margin-bottom:0}
-.hours-label{font-size:.88rem;font-weight:700}
+.hours-label{font-size:.88rem;font-weight:700;white-space:nowrap}
 .hours-bar{height:26px;border-radius:8px;background:var(--green);color:#fff;font-size:.8rem;font-weight:800;display:flex;align-items:center;justify-content:flex-end;padding:0 .6rem;font-variant-numeric:tabular-nums}
 .hours-bar--ai{background:var(--green-ink)}
 @media(max-width:620px){.hours-row{grid-template-columns:1fr}}
@@ -676,7 +676,7 @@ that decide a content budget</li>
           <div class="case-body">
             <figure class="hours">
               <figcaption>Production time per cornerstone article, approx. hours</figcaption>
-              <div class="hours-row"><span class="hours-label">First article, fully manual</span><div class="hours-bar" style="width:100%">~60 h</div></div>
+              <div class="hours-row"><span class="hours-label">First article, manual</span><div class="hours-bar" style="width:100%">~60 h</div></div>
               <div class="hours-row"><span class="hours-label">Second article</span><div class="hours-bar" style="width:58%">~35 h</div></div>
               <div class="hours-row"><span class="hours-label">Once AI-assisted</span><div class="hours-bar hours-bar--ai" style="width:25%">~15 h</div></div>
             </figure>
